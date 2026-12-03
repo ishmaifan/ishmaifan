@@ -1,61 +1,116 @@
-## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishmaifan)
+<div align="center">
 
-# 💻 Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:FBCFE8,100:BFDBFE&height=200&section=header&text=Hi,%20I'm%20Ishma!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+
+### Computer Science Graduate · Aspiring Data Engineer
+
+*Turning curiosity into code, and data into meaningful insights.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D8B4FE?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/ishmaifan)
+
+</div>
+
+## 🌷 A little about me
+
+I'm a Computer Science graduate interested in building 
+intelligent, scalable and data-driven solutions.
+
+
+
+- 📊 Exploring data pipelines, ETL and data warehousing
+- 🤖 Interested in AI, NLP and large language models
+
+
+## 🛠️ My technical toolbox
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=databricks&logoColor=white)
 
----
+![Python](https://img.shields.io/badge/Python-DBEAFE?style=flat-square&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/SQL-FCE7F3?style=flat-square&logo=postgresql&logoColor=black)
+![Java](https://img.shields.io/badge/Java-FFEDD5?style=flat-square&logo=openjdk&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-FEF3C7?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-DBEAFE?style=flat-square&logo=typescript&logoColor=3178C6)
 
-### AI / Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FF6F00?style=for-the-badge)
-![Unsloth](https://img.shields.io/badge/Unsloth-00C853?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+### Data Engineering & Analytics — Currently Exploring
 
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-D1FAE5?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-DBEAFE?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-FEE2E2?style=flat-square&logo=databricks&logoColor=FF3621)
+![dbt](https://img.shields.io/badge/dbt-FFEDD5?style=flat-square&logo=dbt&logoColor=FF694B)
+![Power BI](https://img.shields.io/badge/Power%20BI-FEF3C7?style=flat-square)
 
----
+### AI & Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-FEE2E2?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FEF3C7?style=flat-square&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FEF3C7?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFEDD5?style=flat-square)
+![Unsloth](https://img.shields.io/badge/Unsloth-D1FAE5?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-EDE9FE?style=flat-square&logo=pandas&logoColor=150458)
+![NumPy](https://img.shields.io/badge/NumPy-DBEAFE?style=flat-square&logo=numpy&logoColor=013243)
 
 ### Backend Development
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
 
----
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-D1FAE5?style=flat-square&logo=springboot&logoColor=6DB33F)
+![FastAPI](https://img.shields.io/badge/FastAPI-CCFBF1?style=flat-square&logo=fastapi&logoColor=009688)
+![Maven](https://img.shields.io/badge/Maven-FCE7F3?style=flat-square&logo=apachemaven&logoColor=C71A36)
+![Tomcat](https://img.shields.io/badge/Tomcat-FEF3C7?style=flat-square&logo=apachetomcat&logoColor=black)
 
 ### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Context API](https://img.shields.io/badge/Context%20API-000000?style=for-the-badge&logo=react)
 
-
-
----
+![React](https://img.shields.io/badge/React-DBEAFE?style=flat-square&logo=react&logoColor=0284C7)
+![Angular](https://img.shields.io/badge/Angular-FCE7F3?style=flat-square&logo=angular&logoColor=DD0031)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-CFFAFE?style=flat-square&logo=tailwindcss&logoColor=0891B2)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-EDE9FE?style=flat-square&logo=bootstrap&logoColor=7952B3)
+![Context API](https://img.shields.io/badge/Context%20API-DBEAFE?style=flat-square&logo=react&logoColor=0284C7)
 
 ### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-A08021?style=for-the-badge&logo=firebase&logoColor=FFCD34)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
----
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DBEAFE?style=flat-square&logo=postgresql&logoColor=316192)
+![MySQL](https://img.shields.io/badge/MySQL-FFEDD5?style=flat-square&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-D1FAE5?style=flat-square&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-FEF3C7?style=flat-square&logo=firebase&logoColor=F59E0B)
+![SQLite](https://img.shields.io/badge/SQLite-DBEAFE?style=flat-square&logo=sqlite&logoColor=07405E)
 
-### Deployment
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Modal](https://img.shields.io/badge/Modal-6246EA?style=for-the-badge)
+### DevOps & Deployment
 
----
+![Git](https://img.shields.io/badge/Git-FFEDD5?style=flat-square&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-FEF3C7?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-DBEAFE?style=flat-square&logo=docker&logoColor=2496ED)
+![Jenkins](https://img.shields.io/badge/Jenkins-FCE7F3?style=flat-square&logo=jenkins&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FEE2E2?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Modal](https://img.shields.io/badge/Modal-EDE9FE?style=flat-square)
+
+## 🔬 Featured work
+
+### PatentSum — AI-powered Patent Summarisation
+
+A research project exploring resource-efficient abstractive 
+summarisation of patent documents using large language models 
+and parameter-efficient fine-tuning.
+
+**Key areas:**
+- Natural language processing and LLM fine-tuning
+- QLoRA and resource-efficient training
+- Long-document preprocessing
+- ROUGE and BERTScore evaluation
+
+`Python` `PyTorch` `Hugging Face` `Unsloth` `FastAPI`
+
+## 🌱 Currently growing
+
+- Building end-to-end data engineering projects
+- Learning lakehouse and data warehouse architectures
+- Exploring data modelling and transformation
+- Preparing for Microsoft Fabric Data Engineer Associate (DP-700)
+
+<div align="center">
+
+### Let's connect and build something meaningful ♡
+
+[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-D8B4FE?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/ishmaifan)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:FBCFE8,100:BFDBFE&height=100&section=footer" width="100%"/>
+
+</div>
