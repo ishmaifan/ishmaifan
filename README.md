@@ -98,19 +98,5 @@ and parameter-efficient fine-tuning.
 
 `Python` `PyTorch` `Hugging Face` `Unsloth` `FastAPI`
 
-## 🌱 Currently growing
-
-- Building end-to-end data engineering projects
-- Learning lakehouse and data warehouse architectures
-- Exploring data modelling and transformation
-- Preparing for Microsoft Fabric Data Engineer Associate (DP-700)
-
-<div align="center">
-
-### Let's connect and build something meaningful ♡
-
-[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-D8B4FE?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/ishmaifan)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:FBCFE8,100:BFDBFE&height=100&section=footer" width="100%"/>
 
 </div>
