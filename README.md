@@ -82,7 +82,7 @@ intelligent, scalable and data-driven solutions.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FEE2E2?style=flat-square&logo=streamlit&logoColor=FF4B4B)
 ![Modal](https://img.shields.io/badge/Modal-EDE9FE?style=flat-square)
 
-## 🔬 Featured work
+## 🔬 Recent work
 
 ### PatentSum — AI-powered Patent Summarisation
 
