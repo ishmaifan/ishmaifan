@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:FBCFE8,100:BFDBFE&height=200&section=header&text=Hi,%20I'm%20Ishma!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-### Computer Science Graduate · Aspiring Data Engineer
+### Computer Science Graduate 
 
 *Turning curiosity into code, and data into meaningful insights.*
 
